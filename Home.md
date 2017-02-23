@@ -28,6 +28,6 @@
  - Chuyển phần tài liệu kĩ thuật thành UserGuide cho khách hàng theo từng giai đoạn hoặc cuối dự án.
 
 6. TRIỂN KHAI
-- Nhóm kĩ thuật sẽ triển khai hệ thống
-- BA sẽ hướng dẫn, training cho users, 
-- BA cũng tổng hợp phản hồi và chuyển cho kĩ thuật xử lý
+ - Nhóm kĩ thuật sẽ triển khai hệ thống
+ - BA sẽ hướng dẫn, training cho users, 
+ - BA cũng tổng hợp phản hồi và chuyển cho kĩ thuật xử lý
