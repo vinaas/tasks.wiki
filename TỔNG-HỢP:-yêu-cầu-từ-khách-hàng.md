@@ -11,9 +11,9 @@
  - quy định: `/ten-du-an/Tasks.git`, ví dụ https://gitlab.com/eic-document/Tasks.git
  - chia sẻ cho bạn BA khác để bổ sung tiếp, quay lại bước 1
 
-#### 4. Tạo Issue cho từng commit 
-- mô tả càng chi tiết đầy đủ càng tốt 
-   - dựa theo files khách hàng gửi, 
+#### 4. Tạo Issue cho từng tính năng
+   - mô tả càng chi tiết đầy đủ càng tốt 
+   - đính kèm commitId bên trên để tiện truy cập  tài liệu  khách hàng gửi, 
    - hoặc thông tin đã ghi chú lại khi khảo sát
 - có thể liên kết các issues tính năng liên quan, hoặc gom lại nhiều issues thành tính năng lớn hơn
 - Nếu sau này yêu cầu cho tính năng bị thay đổi, thì commit lên bản khác, và cập nhật commitID  
