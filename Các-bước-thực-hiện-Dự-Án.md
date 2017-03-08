@@ -1,5 +1,5 @@
 
-### Thu thập yêu cầu dự án
+### I. Thu thập yêu cầu dự án
 
 > Thu thập yêu cầu chi tiết và đầy đủ cả cho nhu cầu hiện tại và tương lai của khách hàng
 
@@ -18,7 +18,7 @@
   - trao đổi, cập nhật cũng như thống nhất trên chính gitlab
   - ngay cả email trong đổi, cũng chuyển thành issues cụ thể
 
-### Thực hiện dự án
+### II. Thực hiện dự án
 
 #### 4. PHÂN TÍCH: Các nhóm kĩ thuật cùng với BA, sẽ review, phân tích và thống nhất
 > Các nhóm kĩ thuật chịu trách nhiệm chính trong phân tích, và thống nhất giải pháp
@@ -39,7 +39,7 @@
 - Các phần chưa rõ ràng, đưa ra để thống nhất với khách hàng
 - Tiếp tục thực hiện ở bước 5. cho tới khi đầy đủ
 
-### Triển khai dự án
+### III. Triển khai dự án
 
 #### 6. TRIỂN KHAI
  - Nhóm kĩ thuật sẽ triển khai hệ thống
