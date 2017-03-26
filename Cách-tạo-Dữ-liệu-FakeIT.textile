@@ -1,5 +1,0 @@
-### Generating Fake Data
-***
-
-- tạo UserModel
-VinnasUsers tham khảo File
