@@ -3,7 +3,7 @@
 > Một Module thường có 2 trang cơ bản: trang danh sách + trang chi tiết
 
 - Trang danh sách:
-  - hiển thị danh sách đối tượng, mà users được phép xem, filter theo groupId (từ current UserId)
+  - hiển thị danh sách đối tượng mà users được phép xem, filter theo groupId (từ current UserId)
   - filter (search) actions theo 1 số fields của đối tượng
   - actions cho nhiều đối tượng, ví dụ **Selected Delete**, **Selected Approve**
 
@@ -16,16 +16,25 @@
   - quick Confirm | Approve | ...
 
 ### Cách xử lý:
-- biến listItems chứa danh sách hiện tại, binding với giao diện
-- biên filters binding với phần Filter | Search của trang
-- biến selectedItem dùng để **Create** và **Edit**
-- biên selectedList dùng để **Selected Delete**, ...
+- biến `listItems` chứa danh sách hiện tại, binding với giao diện
+- biến `filters` binding với phần Filter | Search của trang
+- biến `selectedItem` dùng để **Create** và **Edit**
+- biên `selectedList` dùng để **Selected Delete**, ...
 
-#### Xử lý khi filter | search
-> ban đầu biến `filters = null`
-1. User chọn 1 field để filter, cập nhật giá trị của field đó của biến `filters`
-  - ngay cả khi search, thì cũng cập nhật vào filters
-2. sau đó callAPI `/object?filter="value_of_filters"`  
+#### Xử lý khi vừa vào trang (GetAll) | filter | search
+> mặc định ban đầu  `filters = null`
+
+> GetAll tương ứng cho trường hợp lần đầu truy cập vào trang
+
+1. Cập nhật giá trị của filters
+  - `getAll` : áp dụng giá trị mặc định của `filter = null`
+  - khi User chọn 1 trường để filter, cập nhật giá trị của trường đó của filters
+  - ngay cả khi search, thì cũng cập nhật giá trị vào trường `text` của filters
+
+2. Dùng chung 1 xử lý
+  - gom trong 1 function GetAll(filters), _hoặc GetObjects() , với Objects là Users, Groups, Documents, ..._
+  - gọi API `/object?filter="value_of_filters"`, với token dính kèm ở Header Request. Trên server nhận biến filters, nhớ bổ sung thêm trường `userId`, `page=0` mặc định và tiến hành filters như bình thường
+  
 3. ghi đè vào biến `listItems`
 4. Phần còn lại là binding của Aurelia
 
@@ -48,5 +57,4 @@
   - selectedList.add(item_da_chon)
 - Các actions tương ứng sẽ chuyển trạng thái từ "Invisiable" thành "Clickable"
   - Selected Delete, ...
-
 
